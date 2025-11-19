@@ -2,10 +2,11 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
+  base: '/globalinsurance/',
   plugins: [react()],
   server: {
     host: true,
-    port: 3000,
+    port: 5173,
     strictPort: false,
   },
   resolve: {
@@ -13,6 +14,10 @@ export default defineConfig({
   },
   optimizeDeps: {
     include: ['framer-motion'],
+  },
+  build: {
+    outDir: 'dist',
+    assetsDir: 'assets',
   },
 })
 
